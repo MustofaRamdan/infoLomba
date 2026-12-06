@@ -1,0 +1,16 @@
+{
+  "accounts": [
+    "infolomba",
+    "eventmahasiswa",
+    "informasilomba",
+    "lomba.nasional"
+  ],
+  "keywords": [
+    "lomba",
+    "kompetisi",
+    "pendaftaran",
+    "hadiah",
+    "daftar"
+  ],
+  "enableKeywordFilter": false
+}
